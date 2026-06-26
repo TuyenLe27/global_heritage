@@ -1,0 +1,149 @@
+/* Header */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: #ffffff; /* White background when scrolling */
+}
+
+/* Navbar */
+.navbar {
+    background: transparent; /* Transparent to blend with header */
+}
+
+/* Navbar links */
+.nav-link {
+    transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+.nav-link.active {
+    color: #3b82f6 !important;
+    opacity: 0.7;
+}
+
+/* Carousel */
+.carousel-item img {
+    max-height: 500px;
+    object-fit: cover;
+}
+
+/* Card (cho Trang chủ) */
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Monument/Wonder/Contact item */
+.monument-item, .wonder-item, .contact-item, .detail-item {
+    transition: all 0.3s ease;
+}
+
+/* Detail page styles */
+.detail-item img {
+    transition: opacity 0.3s ease;
+}
+
+.detail-item img:hover {
+    opacity: 0.8;
+}
+
+/* Ticker */
+.ticker {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #1f2937;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #3b82f6;
+    color: white;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #2563eb;
+}
+
+.btn-secondary {
+    background-color: #6b7280;
+    color: white;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #4b5563;
+}
+
+/* Content */
+#content {
+    margin-top: 0; /* Ensure content isn't pushed down */
+}
+
+/* Smooth scroll for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Contact social icons */
+.contact-social {
+    display: flex !important;
+    gap: 1rem;
+    align-items: center;
+}
+
+.contact-social a {
+    font-size: 1.5rem; /* Ensure consistent icon size */
+    color: #e5e7eb; /* Match text-gray-100 */
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.contact-social a:hover {
+    color: #60a5fa; /* Match hover:text-blue-400 */
+    transform: scale(1.25);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar-nav {
+        text-align: center;
+    }
+    /* Sửa để không ảnh hưởng đến .contact-social */
+    .flex.items-center:not(.contact-social) {
+        flex-direction: column;
+    }
+    .flex-shrink-0.text-gray-600 {
+        margin-top: 1rem;
+    }
+    .carousel-item img {
+        max-height: 300px; /* Smaller carousel on mobile */
+    }
+    .monument-item img, .wonder-item img {
+        height: 200px; /* Smaller images on mobile */
+    }
+    .monument-item iframe, .wonder-item iframe {
+        height: 150px; /* Smaller iframe on mobile */
+    }
+    .contact-item iframe {
+        height: 200px; /* Smaller iframe on mobile for contact */
+    }
+    .detail-item iframe {
+        height: 200px; /* Smaller iframe on mobile for detail pages */
+    }
+    .detail-item img.main-image {
+        height: 300px; /* Smaller main image on mobile */
+    }
+}
